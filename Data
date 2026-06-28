@@ -1,1 +1,56 @@
 
+local Event = game:GetService("ReplicatedStorage"):FindFirstChild("Modules"):FindFirstChild("Network"):FindFirstChild("Network"):FindFirstChild("RemoteEvent")
+Event:FireServer(
+    "UseActorAbility",
+    {
+        buffer.fromstring("\x03\x05\x00\x00\x00Slash")
+    }
+)
+
+local Event = game:GetService("ReplicatedStorage"):FindFirstChild("Modules"):FindFirstChild("Network"):FindFirstChild("Network"):FindFirstChild("RemoteEvent")
+Event:FireServer(
+    "UseActorAbility",
+    {
+        buffer.fromstring("\x03\x06\x00\x00\x00Behead")
+    }
+)
+
+local Event = game:GetService("ReplicatedStorage"):FindFirstChild("Modules"):FindFirstChild("Network"):FindFirstChild("Network"):FindFirstChild("RemoteEvent")
+Event:FireServer(
+    "UseActorAbility",
+    {
+        buffer.fromstring("\x03\f\x00\x00\x00GashingWound")
+    }
+)
+
+local Event = game:GetService("ReplicatedStorage"):FindFirstChild("Modules"):FindFirstChild("Network"):FindFirstChild("Network"):FindFirstChild("RemoteEvent")
+Event:FireServer(
+    "UseActorAbility",
+    {
+        buffer.fromstring("\x03\x05\x00\x00\x00Punch")
+    }
+)
+
+local Event = game:GetService("ReplicatedStorage"):FindFirstChild("Modules"):FindFirstChild("Network"):FindFirstChild("Network"):FindFirstChild("RemoteEvent")
+Event:FireServer(
+    "UseActorAbility",
+    {
+        buffer.fromstring("\x03\x04\x00\x00\x00Stab")
+    }
+)
+
+local Event = game:GetService("ReplicatedStorage"):FindFirstChild("Modules"):FindFirstChild("Network"):FindFirstChild("Network"):FindFirstChild("RemoteEvent")
+Event:FireServer(
+    "UseActorAbility",
+    {
+        buffer.fromstring("\x03\r\x00\x00\x00Carving Slash")
+    }
+)
+
+local Event = game:GetService("ReplicatedStorage"):FindFirstChild("Modules"):FindFirstChild("Network"):FindFirstChild("Network"):FindFirstChild("RemoteEvent")
+Event:FireServer(
+    "UseActorAbility",
+    {
+        buffer.fromstring("\x03\x05\x00\x00\x00Lacerate")
+    }
+)
